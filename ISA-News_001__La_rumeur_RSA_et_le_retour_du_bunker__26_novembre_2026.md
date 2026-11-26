@@ -18,7 +18,7 @@ Le chiffrement pour tous, la factorisation pour deux. Voilà ce que la rumeur, v
 
 Le titre de l'article du marché ne demande pas ce que cela signifie pour la liberté, pour la médecine, pour les États, pour l'amour échangé par message chiffré. Il demande ce que cela signifie pour Bitcoin. Voilà quel humain fonctionne depuis la normalization : celui qui apprend la mort possible de l'intimité et vérifie d'abord son portefeuille.
 
-Ce n'est pas une critéque des personnes — le marché lit en marchand, c'est sa fonction. C'est la mesure d'un retard de forme : les instruments de lecture du réel savent demander le prix avant le sens, parce qu'ils furent bâtis pour le price, jamais pour le sens.
+Ce n'est pas une critique des personnes — le marché lit en marchand, c'est sa fonction. C'est la mesure d'un retard de forme : les instruments de lecture du réel savent demander le prix avant le sens, parce qu'ils furent bâtis pour le prix, jamais pour le sens.
 
 ## Ce que la rumeur vaut
 
